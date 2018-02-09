@@ -1,0 +1,8 @@
+## February 9th 2018 
+Jonathan writing...
+
+Had lunch with Pippin... we have agreed to approach this as a "rational" hybridization experiment in which the two models to merge are Chess and Rogue (the original... or as original as possible. We should probably do some work to find an actual "original" version). The process will be to map out all the relevant design aspects of both games and for each decide from which model to draw, or whether we need to come up with an actual hybrid feature. These two sets of features should constitute a "hybridization matrix" that will in fact correspond to the design space of this hybrid. _Chogue_ will be one possible trajectory within that space, a series of decision within a finite set of possibilities.
+
+My current purpose is mostly to complete the framework with working chess **pieces** (as we've pretty much established to choose chess pieces over rogue pieces -- this decision should be documented somewhere). We still need the kings (easy) and pawns (a bit more complicated because of the special rules: move twice on first move, eat in diagonal, and queen when reaching the end).
+
+We were also keen on keeping a single screen for the whole **game world** (as in Rogue and Chess). I checked the text mode standards for Rogue era computers and judging from screenshots it seems quite clear that it follows the 80x25 characters standard. In our current framework, this seems too much to fit in one screen and has a very unbalanced ratio for square cells (chess cells). Characters are not squares, they are higher than large. For now, I've settled to the other standard of 40x25 which also feels quite big. Perhaps this will change when the game world is made of smaller room interconnected with corridors (rogue-like).
