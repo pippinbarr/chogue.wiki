@@ -22,3 +22,8 @@ We can also test this scheme in the LevelGen scene which plays very differently 
 I've also enforced that same color pieces are not good to take.
 
 I'm starting to regret the collider-based logic. It was simple to implement but bugs pop up wherein the collections of possible destinations and pieces to take are not correctly updated...
+
+## February 12th 2018 
+Jonathan writing...
+
+Fixed many bugs. Seems much more robust now. Can play both the LevelGen scene and the Level1 scene (the latter being just chess). The main addition is AI refinement. Now when the AI cannot eat anything, it will select the piece that can move closest to the king. It's particularly interesting in the LevelGen scene since the pieces seem much more aware of the king now,
