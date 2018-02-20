@@ -27,3 +27,32 @@ I'm starting to regret the collider-based logic. It was simple to implement but 
 Jonathan writing...
 
 Fixed many bugs. Seems much more robust now. Can play both the LevelGen scene and the Level1 scene (the latter being just chess). The main addition is AI refinement. Now when the AI cannot eat anything, it will select the piece that can move closest to the king. It's particularly interesting in the LevelGen scene since the pieces seem much more aware of the king now,
+
+## February 20th 2018
+Pippin (finally) writing...
+
+I'm writing in here to try to think about how the map generation stuff is going to work. I've just read the existing level generation based on noise and then cellular automata - surprisingly simple, impressively effective. And, of course, not really connected with what we're doing now - but the basic concept of creating a Texture2D with pixels set to wall/not-wall is very clear and doesn't get in the way of anything.
+
+Based on Rogue the plan is to generate levels based on these constraints
+
+- Implied 3x3 grid of possible rooms
+- Rooms can vary in dimensions between some maximum and minimum (based around the padding needed in the grid for hallways)
+- Rooms have some probability of actually being put in (that is, it's possible some grid spaces have no room in them). This is a special case that it might be better to work out after working out a consistent 3x3 rooms version.
+- Rooms can be connected to adjacent rooms by hallways
+- Hallways have a start and end point on the wall of a given room, it can be anywhere along the wall
+- Hallways seem to follow more or less a 'shortest path' between the two points (though for 'diagonals' it's not 100% clear how it decides things, randomly?)
+- Hallways don't 'jiggle' their way, when they're making up an offset between the doors they do the whole offset and then proceed straight
+- There's a special case with hallways when there's an omitted room where it seems like a hallway can trace _around_ the omitted room??? But not always? Oh Rogue, you rogue.
+- Also seems like there's a special case with omitted rooms where you can have an intersection of hallways
+
+Our map can be pretty much exactly the same as Rogue's _except_ that we have the requirement of hallways being at least _two_ tiles broad at all times, which changes the padding etc. but is essentially 'the same thing'?
+
+Things for me to do:
+
+- Generate 9 randomly sized rooms
+- Choose start and end points (different colours)
+- Choose connection points
+- Connect the points
+- Then work out special cases: omitted rooms, omitted connections
+
+Big thing: reachability. Rogue never generates a set of rooms where there's a room you can't get to (does it? How would you know, now that I think about it?) At the very least, Rogue never generates a set of rooms where you can't get to the stairs. So there's an issue of making sure you can get from the start to the finish.
