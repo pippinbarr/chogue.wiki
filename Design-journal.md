@@ -56,3 +56,7 @@ Things for me to do:
 - Then work out special cases: omitted rooms, omitted connections
 
 Big thing: reachability. Rogue never generates a set of rooms where there's a room you can't get to (does it? How would you know, now that I think about it?) At the very least, Rogue never generates a set of rooms where you can't get to the stairs. So there's an issue of making sure you can get from the start to the finish.
+
+__Continues...__
+
+Got the basics of random sized rooms in the 3x3 grid to render in Unity, so I at least can make the parts talk to each other. Now stuck on the problem of representing and connecting the hallways. Probably something where I need to take a break and come back to it as it doesn't seem _that_ complex when I think about it, but the code eludes me. Getting there.
