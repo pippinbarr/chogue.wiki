@@ -28,6 +28,8 @@ Jonathan writing...
 
 Fixed many bugs. Seems much more robust now. Can play both the LevelGen scene and the Level1 scene (the latter being just chess). The main addition is AI refinement. Now when the AI cannot eat anything, it will select the piece that can move closest to the king. It's particularly interesting in the LevelGen scene since the pieces seem much more aware of the king now,
 
+---
+
 ## February 20th 2018
 Pippin (finally) writing...
 
@@ -60,3 +62,28 @@ Big thing: reachability. Rogue never generates a set of rooms where there's a ro
 __Continues...__
 
 Got the basics of random sized rooms in the 3x3 grid to render in Unity, so I at least can make the parts talk to each other. Now stuck on the problem of representing and connecting the hallways. Probably something where I need to take a break and come back to it as it doesn't seem _that_ complex when I think about it, but the code eludes me. Getting there.
+
+## March 12th 2018
+Pippin writing...
+
+Since the last entry there has been plenty of agonising about the way to implement the Rogue algorithm, plenty of false starts and tears. Eventually Jonathan figured our a pretty good approximation and while I was trying to implement the ideas behind that I found the original Rogue algorithm still nestled in the embrace of the Wayback Machine here:
+
+https://web.archive.org/web/20080612035939/http://kuoi.com/~kamikaze/GameDesign/art07_rogue_dungeon.php
+
+I eventually came to be able to understand how to deal with the generation of the dungeon image in all its padding, hallway-space-leaving, "gone" rooms as little corridor sections, horrible glory. At this point we have a pretty-close-to-rogue generation system with the exception that it doesn't have the ability to just _not generate a room_. Which, now that I think about it, isn't actually all that complex to add, so I'll do that in a second.
+
+One major tension that arose from writing the algorithm is that it turns out that at the low resolution we were using initially, the map is kind of horribly limited in the kinds of rooms it can generate (because there's so much padding involved - a tile around a room for 'walls' and then two tiles minimum between padded rooms to provide a space for a hallway). When I created a larger image to be able to incorporate a higher-resolution dungeon, it's starting to look a little hard to read in the actual generated version in Unity. Not sure how to resolve this just yet, but it's a definite issue.
+
+(There are some small problems like the fact I've added extra padding to the top and right of the map to make calculations easier. Should probably just trim them off somehow. Shouldn't be all that hard.)
+
+One fun observation while generating this maps is that it's possible for hallways to be diagonally adjacent and thus traversable by a whole bunch of the pieces. That's chess for you, eh?
+
+I'm wondering whether pieces should be childed to the current tile they're on to facilitate hiding (by enabled/disabling the tile). But that said, in Rogue itself there are are few states:
+
+- A room you've never seen is totally invisible
+- A room you're in is totally visible including enemies
+- A room you've seen but are not in is visible, but you can't see its contents
+
+(And then there's weird-ass behaviour of hallways.)
+
+I guess tiles should always have a reference to pieces on them, and pieces should always have a reference to their current tile. Maybe they do already... I should read the code... okay well the pieces do but the tiles don't. Maybe that matters, maybe it doesn't.
