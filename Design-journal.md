@@ -87,3 +87,20 @@ I'm wondering whether pieces should be childed to the current tile they're on to
 (And then there's weird-ass behaviour of hallways.)
 
 I guess tiles should always have a reference to pieces on them, and pieces should always have a reference to their current tile. Maybe they do already... I should read the code... okay well the pieces do but the tiles don't. Maybe that matters, maybe it doesn't.
+
+---
+
+## March 13th, 2018
+Pippin again
+
+As is my custom, I thought I'd just lay down a few thoughts here since the game has advanced a specific block at this point. This will probably be repetitive (as is also my custom!).
+
+- I added a few more process images to the images section of the process folder of the Unity project. Continues to kind of elude me how to use these 'properly' in conjunction with either the design writing process itself or with some imagined analysis of the game down the line. When I take the screenshots they always feel like important documentation of a moment in the process and I'm often 'proud' of what they represent, but are the obviated by the ability to call up the commit they come from anyway? What is their actual purpose? Without kind of knowing that I always feel uneasy about them. Part of the solution is probably to explicitly fold them into the journal itself. That can be done if you put them in the same folder as the wiki if you've downloaded it as a repository, so maybe that's something I should be doing explicitly.
+
+- Interesting to reflect on why I've been so unconvincing (for me) in terms of writing process stuff here. I definitely think I have a sense of things slipping through the gap between me and Jonathan - that he will magically handle elements of documentation, or worse that I don't bother to write something down _because_ we've talked about it and therefore it's kind of 'already said' and not in need of recording. Which is pretty much the opposite. But it's true that it feels like double work to write down the contents of a conversation we have about something. (This is an aspect that doesn't come up when I work alone because the writing is a form of _talking to myself_ and thus surfacing my own ideas in a conversational way.)
+
+- Thinking about one of the base ideas of the project being to explicitly make choices between Rogue design and Chess design again. It impacts on pretty much everything which is nice. So much so that I think in terms of the dungeon generator I could never have been happy unless our maps were a pretty damn close representation of the real Rogue maps. And, for instance, we're talking about implementing the same visibility rules of the original Rogue. I kind of like slavishly recreating the decisions of somebody else in this slightly new context, but at the same time there's a weird laziness to it? (An inconvenient laziness given how bloody long it took me to do the dungeon generation, though.) I guess I need to wait until we have something that feels more like the actual game to judge how interesting or not this process really is?
+
+- I'm losing the thread of the comedy again when I look at the real game, and it's interesting to me how vital that comedy feels to me in terms of maintaining an interest in the overall game. The key motivator has been laughing about the game and its possible scenarios with Jonathan, that's what has kept me going in the face of less interesting technical challenges. Looking at our aesthetics, I suspect we might need to think about some little comic inflection to the graphics or something? Right now it's so stark. (But so is chess and so is Rogue of course... so would that be breaking the rules?) Hard to say, but I definitely feel a need to reinforce the possibility of laughing at what happens rather than taking is seriously? (And I note that neither Rogue not Chess are especially funny? To me at least... so is Chess+Rogue funny? Consistently?).
+
+- My worst fear is that this turns into a game we try to make a proper game, weirdly. Like something with strategic depth etc. But I suppose if that's something that were to fall into our laps, that's fine?
