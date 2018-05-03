@@ -104,3 +104,20 @@ As is my custom, I thought I'd just lay down a few thoughts here since the game 
 - I'm losing the thread of the comedy again when I look at the real game, and it's interesting to me how vital that comedy feels to me in terms of maintaining an interest in the overall game. The key motivator has been laughing about the game and its possible scenarios with Jonathan, that's what has kept me going in the face of less interesting technical challenges. Looking at our aesthetics, I suspect we might need to think about some little comic inflection to the graphics or something? Right now it's so stark. (But so is chess and so is Rogue of course... so would that be breaking the rules?) Hard to say, but I definitely feel a need to reinforce the possibility of laughing at what happens rather than taking is seriously? (And I note that neither Rogue not Chess are especially funny? To me at least... so is Chess+Rogue funny? Consistently?).
 
 - My worst fear is that this turns into a game we try to make a proper game, weirdly. Like something with strategic depth etc. But I suppose if that's something that were to fall into our laps, that's fine?
+
+---
+
+## May 2nd, 2018
+Jonathan
+
+Today has been about two things: initial level placement and visibility.
+
+#Piece placement
+Current design commitment is that on a new level, incoming pieces (from last level) are distributed on the lower end of the starting room, looking a bit like a regular chess setup. Ready to move. This is also the Rogue way in a way, though it is trivial to speak of "placement" since there is only one player piece. Should we push forward and reproduce as much as possible the chess order of piece types?
+
+As for the enemy pieces, they are scattered randomly in the dungeon rogue-like. There might be some balancing issues here, however I wonder how balanced Rogue actually is. It always felt terrifyingly random.
+
+#visibility
+This is full rogue-like. A player piece can see everything in the room it currently is. When it exits a room, the room is still "discovered" but its content is hidden. Same for the corridors, however they are not discovered at once, like the rooms, but little by little (roughly 1 cell in advance). The difference is that this is true for many player pieces, meaning that multiple rooms (and their content) can be visible at once.
+
+The main departure from Rogue obviously is that the pieces can move more than one tile at the time, meaning the player pieces can venture into undiscovered territory (our design trick here is that potential piece destinations are highlighted without being visible), revealing tiles as they move. this also means that invisible enemy tiles can emerge from the shadows to eat one of your pieces!
