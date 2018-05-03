@@ -121,3 +121,20 @@ As for the enemy pieces, they are scattered randomly in the dungeon rogue-like. 
 This is full rogue-like. A player piece can see everything in the room it currently is. When it exits a room, the room is still "discovered" but its content is hidden. Same for the corridors, however they are not discovered at once, like the rooms, but little by little (roughly 1 cell in advance). The difference is that this is true for many player pieces, meaning that multiple rooms (and their content) can be visible at once.
 
 The main departure from Rogue obviously is that the pieces can move more than one tile at the time, meaning the player pieces can venture into undiscovered territory (our design trick here is that potential piece destinations are highlighted without being visible), revealing tiles as they move. this also means that invisible enemy tiles can emerge from the shadows to eat one of your pieces!
+
+---
+
+## May 3rd, 2018
+Pippin
+
+I merged in a very simple change to the dungeon generation, but it gave me an opportunity to actually experience the game as it is now. It very suddenly feels like a real thing. Centrally, it now has sufficiently many of the rogue/chess combination decisions represented in the system that the experiential consequences are becoming visible instead of notional. There's a really interesting dynamic at play that is like neither game, which feels pretty perfect in terms of this experiment.
+
+There's some kind of a "game feel" thing going on with the pacing perhaps. It feels like a slow game at the moment as pieces sail sedately through their moves. Playing a queen all the way across the dungeon, say, takes some pretty serious journey time. Is it too much? What would the difference be if it were a teleportation style movement, more decisive (and aggressive?). An issue with that would be that in the current lerp-style movement you get to see things revealed as the piece moves, which has a kind of elegance to it system wise? If the teleportation format, would you still reveal the interim room?
+
+I suppose this is a question about chess moves in general. When you lift a piece from the board and place it in its new location, how is that perceived by the other pieces? (So to speak.) Do they live in a 2D world, in which case lifting and placing down a piece is a form of teleportation (much like the things that happen in Flatland). That particularly makes sense for knight moves, which otherwise have to phase through solid objects in the lerp model?
+
+So this could be an argument for: "movement is teleportation, interim spaces are not considered explored"?
+
+Re: meeting an enemy in the dark. This is a super harsh experience! My queen was captured by an invisible rook. In Rogue it's more acceptable to meet an opponent in the dark because they damage but don't usually kill you. In chess it's all or nothing, so you're just a goner! This is mitigated by the idea that you're a party, though. I guess it would make some sense in that way to send lower-value pieces into unknown spaces? Even if they move more awkwardly and are thus more likely to get captured in there?
+
+At any rate, this now feels like an actual game!
