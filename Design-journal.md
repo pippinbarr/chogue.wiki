@@ -157,3 +157,61 @@ Since we often talk about this game in terms of a kind of matrix of decisions wh
 - __Game over__. _Chess_. You capture the enemy king or your king is captured (which is slightly non-chess since that's not something that actually happens in Chess, you get to the move _before_ that eventuality). Need to think about that (but I guess we can say we're taking the king's _movement_ style and significance, but not the chess rules around checkmate). This raises a couple of other possibilities not integrated: stalemate (ha ha - but only possible if we include the idea of not moving into check), and resignation (funny on the player side as a 'restart', but especially funny if the computer opponent resigned.
 
 That will do for now. There are probably others, and there's an opportunity here to write about roads _not_ taken.
+
+---
+
+# May 25th, 2018 -- Jonathan
+
+I have not been diligent in writing what I've been doing!
+
+Essentially I've been concerned with the elusive balance. No big design moves, but playing, trying to find out what aspects of Chogue are engaging and trying to emphasize them,
+
+## The rook emerging from the dark
+
+Certainly, one highlight of Chogue stems from the combination of Rogue's visibility rules and Chess' instantaneous captures. In Rogue, if you stumble upon a previously invisible snake, you might get one surprise hit but you are likely to survive it to adjust your strategy. In Chogue, if you land on a tile that was covered by an invisible enemy piece, you lose that piece straight away. This is made even scarier by the fact that that piece may arrive from quite far, being preceded by a sliding noise (you don't know yet whether it will land on your piece or not, but you fear it will) then seeing it emerge from the dark and eat your piece. As Ben Kybartas observed, Chogue turned Chess into a Survival Horror game.
+
+This is a dramatic moment, however, it takes a lot of place. With the stupid AI, surprise attacks are the main threats in Chogue. And with Rogue's visibility rules, if you send a scout in a piece, it gets eaten, then you lose track of that thing that ate you. And you are condemned to send waves of blind scouts in the room of terror hoping one will land on an uncovered tile, revealing the enemy and allowing you to deal with it.
+
+I felt this was a bit /too/ unfair in regards to Chess' strategic foundations. In this version, I've tried a compromise: you can still get eaten when going into a room, but the room and its contents remains visible afterwards, allowing you to plan a riposte. For now, I feel this is better. It's also less weird visually with the pieces disappearing and popping back.
+
+## Chess reasoning
+
+As mentioned, one thing that we felt was a bit lost was the possibility for chess-like puzzles to occur: how do I cross this room while avoiding or eating these enemy pieces? The stupid AI doesn't help, but the new visibility compromise does. With it, I've increase the number of enemies (to compensate for their stupidity). There are moments where you need to think a second how to navigate the pieces or how to lure enemies in a trap. It's still quite shallow (a better AI would be needed) but it's not trivial.
+
+## Progression curve
+
+When beginning to think the game on the longer term, one issue that arise was how to reconcile Chess and Rogue's very different "arcs". Chess is a game of attrition, with pieces disappearing progressively until resolution. Rogue (as all RPGs) is a story of infinite growth: you get better, stronger, find more advanced weapons... and this is kept in check by the fact that your enemies are following a similar curve. Chogue is in a weird place with the player undergoing attrition and the enemies coming back in force with each new level.
+
+Pippin and I discussed of ways to import Rogue's leveling up on Chess pieces. We also observed that a great part of the appeal of Rogue is loot, which is absent for Chogue. Combining these ideas, I decided to implement "loot pieces" which amount to finding new equipment or potions in Rogue, but in Chess terms, your character doesn't get better, your party is. So you can now find loot pieces which join your party when you capture them.
+
+## Beginning and End
+
+There is also the problems of beginning and end (or absence thereof as in Rogue). Pippin and I liked the idea of beginning with a regular chess board that would represent the first level. The enemy king leaves on his first turn, entering a staircase. This serves the purpose of communicating that this is not a regular chess game, and suggests that you should also be entering that staircase if you want to find the king and checkmate him. There's something of "the princess is in another castle" to this. This is now implemented and I find is quite effective in introducing the game in a very natural way.
+
+The issue with this is that it may be felt as tedious upon replays, once you get the joke. Also, you care about keeping as many pieces since they will be useful later. There is a shortcut, which is to play just a few moves to open a channel for your queen directly to the staircase but testers don't seem to pick up on that quickly. However, it was noted that there's something very satisfying in playing a regular game of chess with the stupid AI and beating the shit out of it.
+
+Remains the question of the end... once again the models collide: end with checkmate or infinite levels. For now, we have chosen both at the same time. As you go deeper, there is increased probability of meeting the enemy king, if you do, you can decide to capture him (the AI is to dumb for an actual checkmate scenario) which leads to a player victory. However, as this might prove frustrating for someone on a good rogue-like run, you can also choose to ignore the king and continue moving forward in infinite levels.
+
+## Difficulty
+
+Procedural generation always makes everything tricky. There are a bunch of parameters that can (and have been) tweaked but in the end it's all very arbitrary:
+
+- Enemy placement: with every level, there are more enemies, but they also increase in piece value (rooks and queens are the masters of Chogue, they become more frequent in further levels)
+- The king only begins to have chances to appear around level 6. Not sure why... the early tests pointed to 7-8 as being high score runs so it felt reasonable to aim for them. However, many things have changes and I'm not sure what's the expected good run anymore. I've managed to find and capture the king without being particularly attentive so perhaps it's too easy... but then I'm also quite the expert at Chogue by now and does the game need to be difficult? Having greatly enjoyed FTL and Into the Breach, I think it should be difficult to reach the king just to increase the excitement of seeing him.
+- Loot pieces also increase, in order to give a change to players to replenish. I also find they afford interesting chess moments as it's sometimes hard to get a piece without it being immediately captured.
+
+## Polish
+
+- I've added a status bar at the bottom, mimicking that of Rogue
+- I've also added a message bar at the top, once again mimicking Rogue. This one is purely for comedy since all pieces always "score an excellent hit" on each other
+- I've added "gold" to be collected. It's useless, but it's part of the dungeon crawling fun. What particularly motivated me to do this was that my status bar felt empty, adding "gold" makes it better!
+- We had discussed of using chess notations to communicate captures (Ben also suggested that independantly) and with the size of our gris, this could yield absurd lines such as Ky31xBj25... I was too lazy to do this one which would require some non-trivial work.
+
+## todo...
+
+Mostly concerned by some bugs:
+- game is sometimes slow, I don't know why.
+- rarely, a capture fails and both pieces are one top of each other... this is really irritating as it's hard to reproduce.
+- selected destination tiles is a bit tricky, you need to click on the center of something that is quite small...
+
+Of course there are possible outstanding design issues but Chogue is a thing now!
