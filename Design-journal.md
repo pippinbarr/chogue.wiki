@@ -210,7 +210,7 @@ Procedural generation always makes everything tricky. There are a bunch of param
 ## todo...
 
 Mostly concerned by some bugs:
-- game is sometimes slow, I don't know why.
+- game is sometimes slow, I don't know why. (edit: I know which script is to blame and it could really increase performances... just hoping I haven't made things less stable)
 - rarely, a capture fails and both pieces are one top of each other... this is really irritating as it's hard to reproduce.
 - selected destination tiles is a bit tricky, you need to click on the center of something that is quite small...
 
