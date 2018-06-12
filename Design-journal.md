@@ -215,3 +215,40 @@ Mostly concerned by some bugs:
 - selected destination tiles is a bit tricky, you need to click on the center of something that is quite small...
 
 Of course there are possible outstanding design issues but Chogue is a thing now!
+
+---
+
+# June 11th, 2018 -- Pippin
+
+It has been a terribly long time since I wrote something in here. 
+
+## MDMA for two...
+
+Part of the reason for that is that Jonathan and I have been doing a lot of our design and development discussion over email rather than in this journal. That's a meta thing to think about in terms of MDMA and how we imagine it working in team based projects. Even with just the two of us it has immediately felt a lot more natural to discuss ideas either in person (which remains deeply ephemeral - occasionally in the past I've taken notes, but it's rare) or over email (which at least leaves a trace and can be folded into the repo at some point). 
+
+Although we've done pretty well I think with email, it's definitely a different approach and it's not really codified in the same way that, for instance, the rigour of a journaling practice or commit messages is. This is really a bit of a blind spot for me in terms of process because team-work is quite outside my experience in development. It's good that we're carrying out the experiment and it makes me wonder how we might work out some ways to make our process as a team a little tighter in terms of process documentation.
+
+## Chess notation
+
+Jonathan's been doing basically all the development work to make Chogue a real thing, but I was finally able to jump in and contribute a small thing to the code which was to have standard chess algebraic notation for the moves made as well as 'flavour text' (ala Rogue) associated with capturing moves. Nothing spectacular code-wise but it feels surprisingly good to play the game with this addition. To be clear this means seeing lines like
+
+`3. Qxbb20 (Your queen captures the bishop) Rh18`
+
+Along with other notations like check (+) and pawn promotion to a queen (=Q).
+
+Pleasingly, we also have to _invent_ a piece of notation because we've moved into having two versions of the project, one in which the pieces have hit-points (HP) and 'fight' by ramming each other according to their movement style (e.g. Rogue-based combat); and one in which the pieces simply capture each other (e.g. Chess-based combat). In the Rogue version, then, you need a symbol that accounts for attacking a square but not actually capturing it (as I write that I wonder whether a fully successful attack should result in you moving to that square? It doesn't in Rogue...). So we now have '*' to indicate "attacks" (but doesn't capture). And associated flavour texts, so:
+
+```
+3. Q*bb20 (Your queen swings and hits the bishop) Rh18
+4. Qxbb20 (Your queen has defeated the bishop) Nc7
+```
+
+## Seeing in the dark
+
+One outcome of having move notation in combination with the 'fog of war' from Rogue is that the notation of black's moves actually tell you some potentially valuable information about what's lurking in there. If you're able to read the board a little (e.g. know roughly which rank and file is which) a black move notation can tell you, say, that a queen is closing in on your little encampment of pieces. It definitely adds to a sense of excitement I think - a tantalising piece of information that makes the dark that much more interesting and alive.
+
+## Where to, bub?
+
+The game is in quite a good state at this point. It has a beginning (default chess board with stairs), a middle (playing chess/rogue in dungeons) and an end ("checkmate" one way or another). A lot of the bugs have been ironed out and it's actually borderline fun to play at this point. It's ended up being strangely interesting!
+
+I guess it's mostly polish from here? No major features needed. Perhaps a couple of smaller conceptual ideas to work through (like the idea of 'checkmate' actually). More bugs. Then... it's done? Vraiment?
