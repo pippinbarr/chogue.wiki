@@ -252,3 +252,57 @@ One outcome of having move notation in combination with the 'fog of war' from Ro
 The game is in quite a good state at this point. It has a beginning (default chess board with stairs), a middle (playing chess/rogue in dungeons) and an end ("checkmate" one way or another). A lot of the bugs have been ironed out and it's actually borderline fun to play at this point. It's ended up being strangely interesting!
 
 I guess it's mostly polish from here? No major features needed. Perhaps a couple of smaller conceptual ideas to work through (like the idea of 'checkmate' actually). More bugs. Then... it's done? Vraiment?
+
+---
+
+# June 20th, 2018 -- Pippin
+
+I want to return to the exercise of writing down design decisions as framed by the two different games. I've already done this before, but it seems worth returning to. I'm going to avoid my habit of lengthy reflection on each element, and if I can I'll try to organise them a bit, as something I'm intrigued by with this hybridisation approach to design is the way that there can be nested design decisions that depend on earlier decisions?
+
+- __Spatial layout = Rogue__ (Other than the opening chess board we use the Rogue dungeon generation algorithm.)
+
+- __Agents = Chess__ (Every entity is represented as a chess piece)
+
+  - __Agent movement = Chess__ (Pieces move as in chess, questionable whether this is distinct, but you could just have the pieces represented with chess symbols)
+
+  - __Player avatar(s) selection = Chess__ (You start on a chess board and this represents your team going into the dungeon. As such you're not a single character but rather a set of characters. In a Rogue-like this would probably be achieved by having you select your team, but we opt for the much cleaner solution of a full set of chess pieces, especially as Rogue doesn't have multiple avatars, and Chogue would be impossible with a single piece for the player.)
+
+  - __AI agent(s) selection = Rogue*__ (The AI agents spawn randomly with increasing difficulty in the dungeons after the first board (where it has a normal chess set). * - Obviously this is an approximation of how Rogue does things, rather than a translation of the algorithm it uses to assign enemies to a dungeon.
+
+- __Turns = Chess__ (Only one piece moves per side per turn)
+
+- __Game over = Chess__ (But only sort of. There is no checkmate in Chogue, only capturing the King or having your King captured. Sprititually it's Chess.)
+
+  - __Continuation = Rogue?__ (We added the option of ignoring capturing the King in order to go deeper, which is a Rogue-like quality, but not strictly something that can happen in Rogue itself as there is no Final Boss)
+
+- __Quantifiable outcome = Chess and Rogue?__ (You can either take your win on capturing the king, equivalent to checkmate (realistically it's just 'the next move'), or you can continue down levels of the dungeon surviving, which is a Rogue form of value. But now I bother to look it up and you __can win Rogue too__ by getting the Amulet of Yendor and returning to the surface. It starts spawning at level 26. This raises the possibility of the King of Yendor. In Rogue you have to then return to the surface. Not sure how it accounts for levels as you go upwards? I guess if it says you 'won on level 3' it means you always made it out? I'm confused. Going down a rabbit-hole of things with this... I think if you quit with the amulet you 'win' on that level? It would make sense (though might kill us) to include these element in the branched versions? Or not.) 
+
+- __Visibility = Rogue*__ (Rooms are visible when you've discovered them (by being in them), corridors are visible around you as you move in them. * - Agents/items remain visible even when you're not in a room. Is this one of the only examples of a real inconsistency?)
+
+- __Items = Rogue__ (The idea of having collectable items comes from Rogue. We have gold pieces, which count toward a score, and we have chess pieces, which replace Rogue's potions/weapons/scrolls/etc.)
+
+- __Promotion = Chess*__ (Obviously this is a chess rule, but it's important to say we actually include it in the game - pawns queen when the reach the 'end' of the board in front of them, signified by a wall. * - Pieces always promote to a Queen, whereas in Chess you choose what piece to promote to.)
+
+- __AI = Chess???__ (We didn't have a specific reference point for AI, but we could claim it's a chess-like AI at least in the sense that it understands it wants to capture your King and focuses on that objective, often to its detriment.)
+
+- __Status UI = Rogue__ (We mimic Rogue's two status bars. The top reports the most recent action as in Rogue, the bottom reports the set of key statistical indicators [level, HP, pieces in team, captures, gold].)
+
+  - __Action reporting = Chess__ (Non-combat moves made are reported in standard algebraic notation)
+
+## The Branch
+Branch 1: Chogue Classic
+- __Combat = Chess__ (Pieces capture immediately and replace the attacked piece)
+
+  - __Action reporting = Rogue__ (Capturing moves are reported in standard algebraic notation with the addition of a Rogue-style flavour message)
+
+Branch 2: Cherry Chogue
+- __Combat = Rogue__ (Cherry Chogue) (Pieces attack squares and can hit or miss, retreating to their own square until defeating the enemy)
+
+  - __Defeat = Chess__ (On defeating an enemy the piece is captured as in chess)
+
+  - __Health = Rogue__ (Chess doesn't have health obviously)
+
+    - __Health points (HP) = Chess__ (Pieces have as many HP as they are worth points in chess, Queen = 9 etc.)
+
+  - __Action reporting = Rogue__ (Attacking and capturing moves are reported in algebraic notation with two new symbols [. = miss, * = hit] and with Rogue-style flavour messages)
+
