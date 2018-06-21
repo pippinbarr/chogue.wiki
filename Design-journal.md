@@ -1,4 +1,4 @@
-## February 9th 2018 
+## February 9th 2018
 Jonathan writing...
 
 Had lunch with Pippin... we have agreed to approach this as a "rational" hybridization experiment in which the two models to merge are Chess and Rogue (the original... or as original as possible. We should probably do some work to find an actual "original" version). The process will be to map out all the relevant design aspects of both games and for each decide from which model to draw, or whether we need to come up with an actual hybrid feature. These two sets of features should constitute a "hybridization matrix" that will in fact correspond to the design space of this hybrid. _Chogue_ will be one possible trajectory within that space, a series of decision within a finite set of possibilities.
@@ -7,7 +7,7 @@ My current purpose is mostly to complete the framework with working chess **piec
 
 We were also keen on keeping a single screen for the whole **game world** (as in Rogue and Chess). I checked the text mode standards for Rogue era computers and judging from screenshots it seems quite clear that it follows the 80x25 characters standard. In our current framework, this seems too much to fit in one screen and has a very unbalanced ratio for square cells (chess cells). Characters are not squares, they are higher than large. For now, I've settled to the other standard of 40x25 which also feels quite big. Perhaps this will change when the game world is made of smaller room interconnected with corridors (rogue-like).
 
-## February 11th 2018 
+## February 11th 2018
 Jonathan writing...
 
 I've implemented a Level1 scene with a basic chessboard and the usual chess layout. The point was to decide on a **turn-taking** mechanic. The options were:
@@ -23,7 +23,7 @@ I've also enforced that same color pieces are not good to take.
 
 I'm starting to regret the collider-based logic. It was simple to implement but bugs pop up wherein the collections of possible destinations and pieces to take are not correctly updated...
 
-## February 12th 2018 
+## February 12th 2018
 Jonathan writing...
 
 Fixed many bugs. Seems much more robust now. Can play both the LevelGen scene and the Level1 scene (the latter being just chess). The main addition is AI refinement. Now when the AI cannot eat anything, it will select the piece that can move closest to the king. It's particularly interesting in the LevelGen scene since the pieces seem much more aware of the king now,
@@ -220,11 +220,11 @@ Of course there are possible outstanding design issues but Chogue is a thing now
 
 # June 11th, 2018 -- Pippin
 
-It has been a terribly long time since I wrote something in here. 
+It has been a terribly long time since I wrote something in here.
 
 ## MDMA for two...
 
-Part of the reason for that is that Jonathan and I have been doing a lot of our design and development discussion over email rather than in this journal. That's a meta thing to think about in terms of MDMA and how we imagine it working in team based projects. Even with just the two of us it has immediately felt a lot more natural to discuss ideas either in person (which remains deeply ephemeral - occasionally in the past I've taken notes, but it's rare) or over email (which at least leaves a trace and can be folded into the repo at some point). 
+Part of the reason for that is that Jonathan and I have been doing a lot of our design and development discussion over email rather than in this journal. That's a meta thing to think about in terms of MDMA and how we imagine it working in team based projects. Even with just the two of us it has immediately felt a lot more natural to discuss ideas either in person (which remains deeply ephemeral - occasionally in the past I've taken notes, but it's rare) or over email (which at least leaves a trace and can be folded into the repo at some point).
 
 Although we've done pretty well I think with email, it's definitely a different approach and it's not really codified in the same way that, for instance, the rigour of a journaling practice or commit messages is. This is really a bit of a blind spot for me in terms of process because team-work is quite outside my experience in development. It's good that we're carrying out the experiment and it makes me wonder how we might work out some ways to make our process as a team a little tighter in terms of process documentation.
 
@@ -236,7 +236,7 @@ Jonathan's been doing basically all the development work to make Chogue a real t
 
 Along with other notations like check (+) and pawn promotion to a queen (=Q).
 
-Pleasingly, we also have to _invent_ a piece of notation because we've moved into having two versions of the project, one in which the pieces have hit-points (HP) and 'fight' by ramming each other according to their movement style (e.g. Rogue-based combat); and one in which the pieces simply capture each other (e.g. Chess-based combat). In the Rogue version, then, you need a symbol that accounts for attacking a square but not actually capturing it (as I write that I wonder whether a fully successful attack should result in you moving to that square? It doesn't in Rogue...). So we now have '*' to indicate "attacks" (but doesn't capture). And associated flavour texts, so:
+Pleasingly, we also have to _invent_ a piece of notation because we've moved into having two versions of the project, one in which the pieces have hit-points (HP) and 'fight' by ramming each other according to their movement style (e.g. Rogue-based combat); and one in which the pieces simply capture each other (e.g. Chess-based combat). In the Rogue version, then, you need a symbol that accounts for attacking a square but not actually capturing it (as I write that I wonder whether a fully successful attack should result in you moving to that square? It doesn't in Rogue...). So we now have `*` to indicate "attacks" (but doesn't capture). And associated flavour texts, so:
 
 ```
 3. Q*bb20 (Your queen swings and hits the bishop) Rh18
@@ -275,7 +275,7 @@ I want to return to the exercise of writing down design decisions as framed by t
 
   - __Continuation = Rogue?__ (We added the option of ignoring capturing the King in order to go deeper, which is a Rogue-like quality, but not strictly something that can happen in Rogue itself as there is no Final Boss)
 
-- __Quantifiable outcome = Chess and Rogue?__ (You can either take your win on capturing the king, equivalent to checkmate (realistically it's just 'the next move'), or you can continue down levels of the dungeon surviving, which is a Rogue form of value. But now I bother to look it up and you __can win Rogue too__ by getting the Amulet of Yendor and returning to the surface. It starts spawning at level 26. This raises the possibility of the King of Yendor. In Rogue you have to then return to the surface. Not sure how it accounts for levels as you go upwards? I guess if it says you 'won on level 3' it means you always made it out? I'm confused. Going down a rabbit-hole of things with this... I think if you quit with the amulet you 'win' on that level? It would make sense (though might kill us) to include these element in the branched versions? Or not.) 
+- __Quantifiable outcome = Chess and Rogue?__ (You can either take your win on capturing the king, equivalent to checkmate (realistically it's just 'the next move'), or you can continue down levels of the dungeon surviving, which is a Rogue form of value. But now I bother to look it up and you __can win Rogue too__ by getting the Amulet of Yendor and returning to the surface. It starts spawning at level 26. This raises the possibility of the King of Yendor. In Rogue you have to then return to the surface. Not sure how it accounts for levels as you go upwards? I guess if it says you 'won on level 3' it means you always made it out? I'm confused. Going down a rabbit-hole of things with this... I think if you quit with the amulet you 'win' on that level? It would make sense (though might kill us) to include these element in the branched versions? Or not.)
 
 - __Visibility = Rogue*__ (Rooms are visible when you've discovered them (by being in them), corridors are visible around you as you move in them. * - Agents/items remain visible even when you're not in a room. Is this one of the only examples of a real inconsistency?)
 
@@ -306,3 +306,41 @@ Branch 2: Cherry Chogue
 
   - __Action reporting = Rogue__ (Attacking and capturing moves are reported in algebraic notation with two new symbols [. = miss, * = hit] and with Rogue-style flavour messages)
 
+---
+
+# June 21st, 2018 -- Pippin
+
+## Hail to the King: How should Chogue end?
+
+One of the outstanding issues we've had with _Chogue_ almost from the beginning has been the question of how it ends. Thanks to our hazy assumptions about how classic _Rogue_ works (we figured, without checking, that it was an infinite series of procedural dungeons) we ended up deciding, without really deciding, to go with chess's endings in terms of our [design through hybridisation](https://www.pippinbarr.com/words/2018/06/12/not-new-project-chogue.html).
+
+That meant that we would use [checkmate as the determiner of a game won or lost](https://github.com/pippinbarr/chogue/wiki/Correspondence#chogue-1). Except that in the context of our dungeons and the balance of the game and most of all the AI, checkmate is pretty hard to accomplish _and_ it's really not very satisfying. So as a kind of further hybrid decision, the game ends when you _capture_ the enemy king or your king is captured. Not quite checkmate, but rather what checkmate implied - which is itself kind of nice, because it's almost a transgressive treat, as a chess player, to _actually capture the opponent's king_ rather than just prove you could. It also fits well with the opening screen of the game, in which the enemy king escapes down some stairs on a regular chess board - it makes dramatic sense that the game ends when you track him down.
+
+![](images/checkmate.png)
+
+All was well with this 'checkmate' decision, with the enemy king appearing with increasing possibility as you go further down in the dungeons. We even implemented the idea that if you're not careful the king will escape down further sets of stairs when threatened, which was fun. However, a challenge emerged when we sent the game out to testers and heard back from one of them that they felt frustrated by capturing the king and having the game end - they wanted something more roguelike in which they could [challenge themselves to go deeper](https://github.com/pippinbarr/chogue/wiki/Correspondence#re-chogue)!
+
+Putting aside the mild elation that anyone wanted to play the game _more_ at all, this was a potential issue. Chess has a very sharp endpoint and isn't designed to last for eons (long, drawn-out games notwithstanding), which is in tension with the roguelike tradition of procedural content and potential infinity. Our response was to scramble our way into a screen in which, upon capturing the enemy king, the player can decide to end there _or_ to carry on exploring the (now kingless) dungeon. This felt like a fair approach, essentially giving players the _option_ of choosing a chess or _Rogue_ resolution to that key moment. It's true that it only felt like a 'good enough' decision, but it was, well, good enough.
+
+![](images/endgame-options.png)
+
+As it turns out, though, we were being somewhat seduced into thinking about _Rogue_ as a _roguelike_ (apparent even in my language above). _Chogue_ is a hybrid of chess and _Rogue_, two _real_ games. It's a roguelike in that sense only, not in the broader game culture meaning of the term. Really, it's a _Rogue_-like, if anything. On the morning of one of our final sprint days to get "_Chogue Classic_" (working title) out the door, I happened to do some reading about _Rogue_ and therefore happened to run into the fact that _Rogue_ totally has [a well-defined ending](http://www.roguelikedevelopment.org/archive/files/misc/EpyxRogueDOSManual/manual.htm).
+
+![](images/rogue-ending.png)  
+_Rogue_ victory screen (image from [The CRPG Addict](http://crpgaddict.blogspot.com/2010/02/rogue-story-and-gameplay.html))
+
+In _Rogue_ your objective is not to go ever downward, surviving infinite levels of dungeon, although it's true that each level is procedurally generated (and thus you potentially _can_ go down infinite levels). No, your objective is to find the Amulet of Yendor and return it to the surface. The amulet spawns on level 26. So this actually gives _Rogue_ a very well-defined structure. (If you're curious you can read a couple of people's reports of finishing _Rogue_ [here](http://crpgaddict.blogspot.com/2010/02/rogue-story-and-gameplay.html) and [here](https://groups.google.com/forum/#!topic/rec.games.roguelike.rogue/IQKhqRK0sAs).)
+
+After telling Jonathan about it, both of us shared the same immediate thought: "The King of Yendor!" _Rogue_'s structure solved the problems we'd been having with _Chogue_ entirely. The objective of _Chogue_ is now to capture/vanquish the King of Yendor and then return to the "light of day" (_Rogue_'s manual and the game itself talk endlessly about this), which will be represented by the initial chess board level. It's a very neat and tidy solution to what was one of the few elements of the game that was feeling kind of dissatisfying and not cleanly resolved. It also addresses the desire for more 'extreme'/elongated play as we've set the King of Yendor to appear at level 13 (26 was deemed too insane in our context), and getting there and back will _not_ be easy. It's very satisfying that it comes directly out of the method of design via hybridisation we've been using all along in terms of choosing a decision from one game or the other.
+
+![](images/king-on-level-13.png)
+
+Another bonus of this approach that we discovered is the reintroduction of a tiny amount of narrative. Very early in our design process we'd talked about making a very different version of a chess+_Rogue_ game that [focused on procedural storytelling](https://github.com/pippinbarr/chogue/wiki/Correspondence#game-ideas-thread), a challenge we were both interested in. Over time, obviously, _Chogue_ became a more formal game and the narrative drained away. With the introduction of a quest structure, though, and particularly in the form of the King of Yendor the narrative element is back in a pleasingly understated way.
+
+Simply finding the in the game king is a thrill, but noticing that when he attacks or is attacked the flavour text says something like "The King of Yendor captured your pawn" is surprisingly powerful. Every other piece is referred to only by its type, only the King of Yendor is named in this way, and it implies a potentially epic backstory that the player can, if they wish, fill in for themselves. The disjunction between that kind of narrative and chess is especially fun. Along with this, the game now has an _ending_ with a narrative resolution, the player having gone on their long journey to slay the King of Yendor and then return home to be celebrated. It _means something_, you know?
+
+![](images/king-flavour-text.png)
+
+So in the end, by staying true to the design process we set for ourselves of choosing decisions from either chess or _Rogue_, and remembering that we're talking about _Rogue_ and not a roguelike, we've ended up with a kind of perfect shape for the game that will hopefully satisfy its players as much as it satisfies us. It _feels good_ to follow a semi-formal process like this and see that the result of that commitment is a really _coherent_ piece of work.
+
+Long live the King of Yendor!
