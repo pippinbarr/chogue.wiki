@@ -1,7 +1,7 @@
 # game ideas thread
 
 ```
-me to Jonathan
+Pippin to Jonathan
 02/05/2017
 ```
 Oh shit... Rogue Chess seems amazing...
@@ -23,7 +23,7 @@ Technoculture, Art and Games Lab (TAG Lab),
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 02/05/2017
 ```
 Have we finally solved Interactive Procedural Systemic Narrative Story Generation?
@@ -32,7 +32,7 @@ Have we finally solved Interactive Procedural Systemic Narrative Story Generatio
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 02/05/2017
 ```
 ugh! Why do these hipster games only work on ios! they look great!
@@ -40,7 +40,7 @@ ugh! Why do these hipster games only work on ios! they look great!
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 03/05/2017
 ```
 Whoa. Epic drawing/design sketch!
@@ -60,7 +60,7 @@ Basically I love chess-based navigation of space and the rest I'm struggling wit
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 04/05/2017
 ```
 Indeed there are two projects there with different "points"
@@ -76,7 +76,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 04/05/2017
 ```
 Right. Right.
@@ -88,7 +88,7 @@ Was realising this morning that you could effectively have 'blitz' and other var
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 11/05/2017
 ```
 Let's keep the Rogue Chess idea as a good candidate. Discussing the design details would probably be better in person--there could be many possibilities!
@@ -104,7 +104,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 14/05/2017
 ```
 Makes sense. I'll try to have some thoughts about it by the time I'm back! It's definitely a funny idea.
@@ -113,21 +113,21 @@ Four Last Things still good after your first 10 minutes? Love the idea and it lo
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 15/05/2017
 ```
 It actually gets better. I can't get enough of seeing the main character walk around.
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 15/05/2017
 ```
 Haha, yeah, I'm excited about that aspect! I love the idea of being a pawn, too... can't even change direction!
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 15/05/2017
 ```
 Ha ha, I was talking about Four Last Things though I realize that was impossible to know ! ;)
@@ -138,7 +138,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 15/05/2017
 ```
 Haha, oh right! I guess I need to play this game!
@@ -147,7 +147,7 @@ Yeah that's right... a very non-exploratory piece... might be totally uninterest
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 15/05/2017
 ```
 ah! I love the class selection menu--and even more the fact that choosing the pawn is exactly the stupid decision it sounds like.
@@ -157,7 +157,7 @@ ah! I love the class selection menu--and even more the fact that choosing the pa
 # tried something
 
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 14/06/2017
 ```
 Probably better without the texture
@@ -166,14 +166,14 @@ Probably better without the texture
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 14/06/2017
 ```
 Good to be able to visualise a bit! Yeah the aesthetics will be an interesting one... in my head for now it kind of just looks like lichess, but there are many possibilities... shape looks interesting though... generated or by you?
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 14/06/2017
 ```
 hand generation ;)
@@ -184,14 +184,14 @@ Easy to try different things!
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 14/06/2017
 ```
 Indeed. And looking forward to actually playing it on Friday! (Do you have a base diameter for your chess pieces? I'll print grids of the appropriate scale...)
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 14/06/2017
 ```
 oops, not at home... from memory, roughly an inch? will check tonight.
@@ -199,14 +199,14 @@ oops, not at home... from memory, roughly an inch? will check tonight.
 ---
 # chess pieces
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 15/06/2017
 ```
 their diameter is 2cm
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 15/06/2017
 ```
 Excellent!
@@ -214,7 +214,7 @@ Excellent!
 ---
 # Rogue Chess repository
 ```
-me to Jonathan
+Pippin to Jonathan
 15/06/2017
 ```
 Hey Jonathan,
@@ -225,14 +225,14 @@ Just realised I've become a github person though - do you have an account so I c
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 16/06/2017
 ```
 seems I do have a github username: unkelben
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 16/06/2017
 ```
 Ah, excellent. We need a new working title... any thoughts?
@@ -243,7 +243,7 @@ I kind of like Chesslike?
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 16/06/2017
 ```
 King's Quest is quite funny but it will be very confusing. Zero findability on search engines ;)
@@ -258,7 +258,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 16/06/2017
 ```
 Yeah that's fair...
@@ -272,14 +272,14 @@ Hehe...
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 16/06/2017
 ```
 I'm addicted to naming and have a weird aversion to working titles. "Let's Play: Ancient Greek Punishment" started as "The Greek Futility Games" and the folder name haunts me to this day...
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 16/06/2017
 ```
 Chesscapade?
@@ -287,7 +287,7 @@ Chesscapade?
 ---
 # More titles
 ```
-me to Jonathan
+Pippin to Jonathan
 16/06/2017
 ```
 Chesscape <- Gets at the idea of escaping a room + the 'landscape' of the board
@@ -302,7 +302,7 @@ Chessence <- Already a chess variant!
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 16/06/2017
 ```
 Chessticulus : It's chess, it's latin, it's fabulus, and a little bit
@@ -310,7 +310,7 @@ testicles.
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 16/06/2017
 ```
 I agree that working titles are the worst... they stick around and pollute everything... however... that might be part of our... method!
@@ -331,7 +331,7 @@ Gah Meuh Bitte
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 17/06/2017
 ```
 Hmmm... quite like Gambit being in there yeah... Rogue Gambit has a ring to it...
@@ -340,7 +340,7 @@ Damnit. How about untitled-chess-roguelike for a project name for now? For folde
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 17/06/2017
 ```
 sure ;)
@@ -348,7 +348,7 @@ sure ;)
 ---
 # v r 3 materiel
 ```
-me to Jonathan
+Pippin to Jonathan
 04/07/2017
 ```
 ...
@@ -361,7 +361,7 @@ Plan to think about it a bit more this week - main concern is still that it's la
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 04/07/2017
 ```
 yes for Chogue!
@@ -378,7 +378,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 05/07/2017
 ```
 Hehe, great. Chogue for now then. So ungainly!
@@ -388,7 +388,7 @@ I like your point about experimental game design _as a thing_. Something worth o
 ---
 # Choguery
 ```
-me to Jonathan
+Pippin to Jonathan
 14/08/2017
 ```
 Hey we're back in Montreal and I thought I should check in on Chogue! How're you various other things going? When should (and should) we get back into the Chogue saddle do you think?
@@ -400,7 +400,7 @@ Anyway, I'm back!
 ---
 # Also
 ```
-me to Jonathan
+Pippin to Jonathan
 22/08/2017
 ```
 Hey - also
@@ -411,14 +411,14 @@ Hey - also
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 22/08/2017
 ```
 Chogue--how about a day of coding to get a foundation? Perhaps with that it will be easier to contribute at odd times. Sometime late next week?
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 22/08/2017
 ```
 Chogue - yes absolutely, that sounds ideal. I spent a bit of time looking at a JS chess library to glean some structuring ideas, and wrote some stuff about that (it's in the repo), but did end up a bit daunted by the calculations needed for the AI. Almost got to something but didn't quite grasp it fully (to do with assigning a value to every square associated with attacks/defenses).
@@ -426,7 +426,7 @@ Chogue - yes absolutely, that sounds ideal. I spent a bit of time looking at a J
 ---
 # We have a level
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 14/12/2017
 ```
 Hey!
@@ -442,14 +442,14 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 15/12/2017
 ```
 Amazing!! The cave-look is kind of growing on me now in its nice non-chess-appearance... the organic versus the cartesian...
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 18/12/2017
 ```
 A little update... you can look at the git comments for some details if you want... essentially decided to not use sprites but all 3D models generated from the unicode font (essentially for more crispitude and resolution independance).
@@ -464,7 +464,7 @@ best,
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 27/12/2017
 ```
 Whoooooa... really came along well (and excellent to be able to read those commit messages and get a sense of how it went). I'm turning my mind back to all things Unity right now so hoping to be able to actually participate. I'll find some time to sit with the build and try to comprehend how it currently does what it does!
@@ -473,7 +473,7 @@ Hope you had an excellent Christmas! We're back from London now and settling int
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 8 Jan
 ```
 Hey!
@@ -488,7 +488,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 9 Jan
 ```
 Wowsers. I've been so useless on this project. Got totally pulled into teaching, and it turns out that teaching CART 415 involves starting a new project in Unity (I'm teaching the class based on Unity's TANKS! tutorial and essentially doing a big (too big?) version of the project myself where I'm trying to interrogate each of the core GameObject categories in the engine - yikes. Plus trying to use branching intelligently relative to development and to The Method)
@@ -497,7 +497,7 @@ A walk through on the project sounds like a really excellent idea, let's do it. 
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 9 Jan
 ```
 Wow, sounds like a big bite! Curious to know what "interrogate the core gameobject" means!
@@ -512,7 +512,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 9 Jan
 ```
 Sounds like a good plan. 9.15h it is! It'll be great to get a sense of the setup, and of course the actual implementation is going to introduce these (glaringly obvious, yet unthought of by me) questions around the camera in relation to moving... so true. Hmmm. I guess a further option is only being able to move within the visible space. (Which could, somewhat hilariously, be the size of a chessboard... and then imagine if when you started the game you're kind of in a clear space so it's just 8x8, but suddenly you move and start seeing cave walls... but anyway, racing off too far!)
@@ -524,7 +524,7 @@ And I will attempt to put into works the TANKS!ES project too, somehow
 # Chogue update
 
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 15 Jan
 ```
 new Black and white pieces (and chessboard colors)... look much better unzoomed too. Some piece distribution happening in MapMaker.
@@ -536,7 +536,7 @@ new Black and white pieces (and chessboard colors)... look much better unzoomed 
 # chogue-- you can play!
 
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 15 Jan
 ```
 We have AI!
@@ -562,7 +562,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 16 Jan
 ```
 Wow, this is coming along so well! Interesting though on pieces eating their own... kind of disturbing...
@@ -579,7 +579,7 @@ Pippin
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 16 Jan
 ```
 I don't think the "good" is to find a hybrid solution for all aspects... What I like here is to expose the options... All the different ways the child of Chess and Rogue could turn out. His mother's eyes and his father's hair, but skin that is between theirs. A good paper title would be something like : "Chogue: an experiment in rational game genre hybridation" (rational meaning that we choose the traits knowingly)
@@ -604,7 +604,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 23 Jan
 ```
 These are wise words. I guess the series element is a possibility (though it creates more work) in that it more explicitly represents the idea of a possibility space. Though whether people would actually be interested to see such variations would be up for grabs. I sometimes wonder at that sort of level whether we could procedurally generate rulesets/decisions that favour chess or rogue, but I suspect there's a programming nightmare beneath that idea...
@@ -613,7 +613,7 @@ Definitely amazing that the game lives though! It feels pretty nice... really li
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 26 Jan
 ```
 Oh wow... a procedurally (or at least randomly) generated hybrid! That's kind of exciting if all aspects were modular enough that we could switch from one to the other without it being anchored to the others.......
@@ -623,7 +623,7 @@ Oh wow... a procedurally (or at least randomly) generated hybrid! That's kind of
 # [Chogue] 3 x Rogue maps
 
 ```
-me to Jonathan
+Pippin to Jonathan
 9 Feb
 ```
 (Figuring I'll tag chogue emails like that in the subject line)
@@ -650,7 +650,7 @@ Pippin
 # chogue
 
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 9 Feb
 ```
 Now has bishops and queens.
@@ -661,7 +661,7 @@ way too big. Even now, it's a bit overwhelming... even in full-screen.
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 9 Feb
 ```
 Nice!
@@ -676,7 +676,7 @@ Look at Rogue specifically it looks more like it just joins nearby rooms with a 
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 9 Feb
 ```
 The wikipedia page is pretty good (with some references to accounts from the authors) https://en.wikipedia.org/wiki/Rogue_(video_game)
@@ -685,14 +685,14 @@ It seems the map is indeed a 3 x 3 "tic tac toe"
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 9 Feb
 ```
 Oh right you are - that's a nice page about it too. Okay so the generation thing seems more manageable. 9 x random sized rooms, delete with some probability, join rooms with probability, done, make sure all rooms are reachable, done...?
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 9 Feb
 ```
 Yes, the "make sure all rooms are reachable" is possibly tricky. I'm sure there's a simple way but can't find it right now.
@@ -704,7 +704,7 @@ oh, and the passages do intersect sometimes in Rogue it seems, leading to "fat" 
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 10 Feb
 ```
 Yeah, surely the reachable can't be THAT bad...? At the very least it's the kind of thing there are definitely available techniques for somewhere.
@@ -713,7 +713,7 @@ Looks like the intersecting stuff is happening because the passages are trying t
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 10 Feb
 ```
 If you take care of the dungeon, my next step will be to setup level 1 with the basic chessboard and two "armies". This will allow me to play with the turn-taking possibilities. Which are:
@@ -737,7 +737,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 13 Feb
 ```
 Yep, this sounds right to me. I've been examining dungeon stuff and even found something that looks relatively helpful on Unity's learning site. The trick will be making it really look like Rogue I think... ideally it should be recogniseable _that_ generation style... with the 3x3 grid and weird hallways...
@@ -761,7 +761,7 @@ I'll keep trying to think about it, of course, but yeah - yikes.
 
 ---
 ```
-Jonathan Lessard to Pippin
+Jonathan to Pippin
 1 Mar
 ```
 Hi!
@@ -773,7 +773,7 @@ Are you available tomorrow before the FT meeting (or after) ? In my half-sleep y
 # Choguing slowly along
 
 ```
-me to Jonathan
+Pippin to Jonathan
 10 Mar
 ```
 Hey Jonathan
@@ -796,7 +796,7 @@ Pippin
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 10 Mar
 ```
 Oooh! This looks great.
@@ -813,7 +813,7 @@ Jonathan
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 11 Mar
 ```
 Heh, PCG heroes. That's us!
@@ -824,7 +824,7 @@ Probably don't have time for another burst, but you're right this can be integra
 # [Chogue] Interested edge case
 
 ```
-me to Jonathan
+Pippin to Jonathan
 12 Mar
 ```
 Was just generating some levels while working on the generation stuff and ran into this
@@ -835,7 +835,7 @@ Note that the diagonally adjacent hallways in the top centre would be traversabl
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 12 Mar
 ```
 That's perfect!
@@ -844,7 +844,7 @@ BTW do you have the link to the algo description? I'm curious to see what the "s
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 12 Mar
 ```
 You were not far off actually!
@@ -859,7 +859,7 @@ I've also just integrated the algorithm back in with the map maker
 # [Chogue] A little more
 
 ```
-me to Jonathan
+Pippin to Jonathan
 12 Mar
 ```
 Did a bit more on this and I think the generator is now roughly equivalent to the real Rogue, yielding this kind of thing
@@ -878,14 +878,14 @@ Pippin
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 14 Mar
 ```
 Don't worry for time! This is for fun, friendship and a chance at achieving beauty! There's no rush.
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 14 Mar
 ```
 Hehe. Perhaps Chogue can dislodge football as the true Beautiful Game!
@@ -895,7 +895,7 @@ Hehe. Perhaps Chogue can dislodge football as the true Beautiful Game!
 # chogue awakens!
 
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 1 May
 ```
 Not much new, but back to the living!
@@ -921,14 +921,14 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 1 May
 ```
 Oh nice! Yeah I've been thinking about Chogue lately... it's so evocative and easy to explain to people. Guess we're pretty close to a version that has the basic set of ideas enough to be "complete" such that we can see what it really feels like to play?
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 2 May
 ```
 May be a stupid question but what does the "m_" prefix mean in the dungeon generator variables?
@@ -941,7 +941,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 2 May
 ```
 Totally unstupid - it's a carry-over from doing Unity tutorials, they use it to denote member variables in a class and sometimes I try to appear organised and clever by using it too...
@@ -950,7 +950,7 @@ I like the placement idea - perfect solution for right now and we see how it fee
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 2 May
 ```
 In the end, I did differently: pieces all begin in the first room. Part of it is laziness, but there are some design reasons... essentially it's both more chess-like and more rogue-like. I think it should be fine, you would need a really tiny room not to be able to fit your party! (I hope)
@@ -959,7 +959,7 @@ In the end, I did differently: pieces all begin in the first room. Part of it is
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 2 May
 ```
 Whoa... this is really starting to look like a real thing!!
@@ -970,7 +970,7 @@ As I look at it and imagine the blind halls I'm reminded of the weirdness of mov
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 2 May
 ```
 The current reasoning for piece order is the order in which they entered the stairs in the past level... (we could change that)
@@ -986,14 +986,14 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 2 May
 ```
 Hm. Weird. Okay. I will take a look at the generator!
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 2 May
 ```
 Actually, the freeze hasn't happened for a while... maybe it was one of my things.
@@ -1008,7 +1008,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 2 May
 ```
 Hmm ok. Just updating Unity for the billionth time (apparently now it's REALLY 2018 because Unity says so).
@@ -1019,7 +1019,7 @@ The queen thing... yes, it does seem like all squares a piece traverses should b
 # [Chogue] Level colouring etc.
 
 ```
-me to Jonathan
+Pippin to Jonathan
 2 May
 ```
 Easy fix for the level colouring, but I'll hold off inserting until you're done with your day's work as I don't want to step on it.
@@ -1034,7 +1034,7 @@ Pippin
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 2 May
 ```
 Hi!
@@ -1053,7 +1053,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 3 May
 ```
 Changes merged (after a pull). Wow it looks really great! Some very nice moments visible now as you move through the space, especially once when I played a queen all the way across the dungeon which means she passed entirely through a room on her way, with the pieces in there appearing and disappearing on cue. Very interesting.
@@ -1064,7 +1064,7 @@ Huh, this is a real thing now it seems...
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 3 May
 ```
 Ok, try this out! I think I fixed most functional bugs. We probably have what we need to assess where we want to go with this. Monday after our RC meeting? or tomorrow?
@@ -1085,7 +1085,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 3 May
 ```
 Whoooooaaa. As you say, definitely more performant when built. Great to see it behaving itself in WebGL too. Phew.
@@ -1098,7 +1098,7 @@ Now that it's a Real Game it feels weird to have pieces resurrect between levels
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 3 May
 ```
 Since I can't let go, I've made a multilevel version with high score and all (same link). You only need to get one piece to the stairs (rogue like) and all your remaining pieces move to the next level. It's kind of fun! I could get to level 7.
@@ -1113,7 +1113,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 3 May
 ```
 Hmmm yeah, this is a very real game now.
@@ -1142,7 +1142,7 @@ What else?
 # chogue
 
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 4 May
 ```
 hey I was thinking... do you want to show Chogue at Flop next week?
@@ -1152,7 +1152,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 5 May
 ```
 Hmm! Definitely could do. I'm afraid my French isn't up to the speed needed in FLOP. I went to one a while back and it was interesting, but I was definitely lagging behind in comprehension and didn't contribute much...
@@ -1163,7 +1163,7 @@ https://github.com/pippinbarr/chogue/wiki/Design-journal#may-5th-2018----pippin
 ---
 
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 7 May
 ```
 I think I might chok(gu)e on Flop. I hadn't thought of the fact that I would also be compelled to give feedback myself and I need a break of that ;) Another time?
@@ -1200,7 +1200,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 7 May
 ```
 Yeah, fair enough re:FLOP. It is exhausting to think of opining on... anything.
@@ -1209,7 +1209,7 @@ Meeting today was good! Do we have clear next steps? I feel a little vestigial r
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 8 May
 ```
 All right, I implemented some new stuff! I like the changes, there are definitely some "chessier" moments with the less stupid AI. The loot pieces are kind of cool. Also much less queens to begin with. Still missing the black king at some point. (I'm particularly satisfied of having found the piece not eaten bug--I hope!) You can try it out here https://jonathanlessard.net/chogue/ and tell me what you think!
@@ -1223,7 +1223,7 @@ Jonathan
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 8 May
 ```
 Ah, this is a big change alright! Feels much smoother for sure, much chessier as you say.
@@ -1238,7 +1238,7 @@ This is looking pretty great. I will think about status bars and screens a bit a
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 8 May
 ```
 ha ha!
@@ -1253,14 +1253,14 @@ Jo
 # [Chogue] Screen "Design"
 
 ```
-me to Jonathan
+Pippin to Jonathan
 10 May
 ```
 Hey - I see you've been active on the game today so I'm going to refrain from going in and trying to implement any design idea stuff.
 
 Thinking about screens and informational context it seems to me we would have:
 
-top bar = Chogue by Jonathan Lessard and Pippin Barr
+top bar = Chogue by Jonathan and Pippin Barr
 
 That can just stay there throughout the game I imagine?
 
@@ -1290,7 +1290,7 @@ Hmmm.
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 10 May
 ```
 I suppose the question is what this is adding. One of my testers wanted this kind of info because the only "depth" value wasn't explicit enough as to what the challenge was like (depending on what you got along the way)... however Rogue is as unfair and only provides that info. If we give more, I suppose we'll also have to tally "high score" for each? People going for the maximal walkthrough might be interested but it's not indispensable (and neither chess nor rogue really give that much progress info). So... not sure!
@@ -1320,7 +1320,7 @@ yes, we could certainly do that.
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 12 May
 ```
 Hmm. I am thinking about these. Yellowknife beckons though so may have to return to it when we're back!
@@ -1329,7 +1329,7 @@ Hmm. I am thinking about these. Yellowknife beckons though so may have to return
 # chogue update
 
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 9 May
 ```
 You now start on the chess board... I really like it, it seems to tell
@@ -1351,7 +1351,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 9 May
 ```
 Wow this is another big step in the experience! The opening board is _so good_, and you're right there's absolutely no need to have a title screen, far better without it. Just needs Chogue in the status bar. And perhaps our names too somewhere. Though that I'm less clear on graphically.
@@ -1364,7 +1364,7 @@ Didn't find a king, but I'm also quite bad at our game so far. Hehe.
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 10 May
 ```
 About that transforming queen... I haven't seen anything like it... but I'll stay on the lookout in the case it repeats itself.
@@ -1373,14 +1373,14 @@ Relying on collision detections for everything sounded like an easy idea at the 
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 10 May
 ```
 Oh no... yes it struck me as genius at the time!
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 10 May
 ```
 the problem is in the sequencing... sometimes the collision registers right after my code to check whether I've capture something and all goes to hell... so I have to add little pauses once in a while to let collisions be registered... and this doesn't give the same results if the program runs faster or slower !!
@@ -1389,7 +1389,7 @@ There might be intelligent solutions to these problems but I don't know them. I 
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 10 May
 ```
 Aw shit.
@@ -1398,7 +1398,7 @@ Hmm, is it worth contemplating the terrors of refactoring to run some kind of so
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 10 May
 ```
 Nooooooooo!
@@ -1407,7 +1407,7 @@ I think it's under control ;)
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 10 May
 ```
 hehe
@@ -1416,7 +1416,7 @@ hehe
 # [Chogue] notation
 
 ```
-me to Jonathan
+Pippin to Jonathan
 10 May
 ```
 Oh also, it occurs to me it would be neat to include chess notation somewhere in this game. Maybe even just as simple as the 'last move' being recorded in the status bar, so it would say things like
@@ -1431,7 +1431,7 @@ Thoughts.
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 10 May
 ```
 That's hilarious though
@@ -1446,7 +1446,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 12 May
 ```
 Oh yes, that's a good point!
@@ -1492,7 +1492,7 @@ Thanks for sending me the game, I really enjoy seeing where it goes!
 # Chess notation branch
 
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 7 Jun
 ```
 Hi,
@@ -1522,7 +1522,7 @@ Jonathan
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 10 Jun
 ```
 Okay got it. I will try to look at this early next week and get that going...
@@ -1533,7 +1533,7 @@ HP potions makes sense! Yeah there's something frustrating about a wounded queen
 # Chess notation
 
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 7 Jun
 ```
 Hi,
@@ -1549,7 +1549,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 7 Jun
 ```
 Hmmm. Only displaying on attack/hit is one route for sure, the other is to do notation per full chess turn (one white move and one black)...
@@ -1588,7 +1588,7 @@ We'd also want to be able to detect check in order to put the + in the move stat
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 7 Jun
 ```
 That makes sense! (as long as it fits on one line, our screen is already packed!)
@@ -1597,7 +1597,7 @@ That will require a memory of the last move... I'll implement that before handin
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 7 Jun
 ```
 Ah good point! The last move. Okay sounds good. I thiiiink it'll fit? The status line is pretty long and the worst case is something like
@@ -1610,7 +1610,7 @@ Ah good point! The last move. Okay sounds good. I thiiiink it'll fit? The status
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 7 Jun
 ```
 Sounds good! Current implementation is that only there is only one message but we can put both.
@@ -1623,14 +1623,14 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 10 Jun
 ```
 Hm. Have to say I quite like the walls visible thing? I guess it's busier but feels more 'right' to me somehow... more Rogue-y obviously, for one thing...
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 11 Jun
 ```
 We keep it then!
@@ -1640,7 +1640,7 @@ We keep it then!
 # HitPoint version
 
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 7 Jun
 ```
 Hi,
@@ -1658,7 +1658,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 10 Jun
 ```
 Oh god. Finally played a round of this. It's stupid but funny for sure. Definitely needs a 'hit' sound I guess to make that feel more like something. Definitely adds pretty fun dynamics around health of pieces...
@@ -1671,7 +1671,7 @@ So... huh. Actually it's pretty cool. I mean, if it works out we could I suppose
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 11 Jun
 ```
 All right!
@@ -1686,7 +1686,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 11 Jun
 ```
 I believe in you!
@@ -1700,7 +1700,7 @@ Hehe.
 # Chogue
 
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 25 May
 ```
 Some new stuff on Chogue!  (https://jonathanlessard.net/chogue/)
@@ -1716,7 +1716,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 2 Jun
 ```
 Holy shit...
@@ -1735,7 +1735,7 @@ Pippin
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 5 Jun
 ```
 The "damage model" is worth thinking about, it would really change the dynamic. I had thought of something like progressive damage rather than immediate captures but couldn't figure what to do with the attacking piece if it couldn't replace the victim... I had presumed it could take a random valid move like the loot pieces but thought it was really too unfair if it landed on a covered tile and get attacked right after (though now that I think of it, it's not as bad if you're not killed in one shot either). However the idea of going back were you were (Rogue style) makes sense. Although I can imagine the ridicule of those rooks that cross the whole map to hit you and then would fly back accross to their darkness... could be funny!
@@ -1748,7 +1748,7 @@ Jonathan
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 5 Jun
 ```
 Hehe, yes, the image of the queen/rook coming, whacking you, and then sliding away is definitely part of the appeal of that mode. An issue would be how to indicate hit points (I'm assuming you'd have hit points corresponding to points value (9 for a queen, 5 for a rook, etc.)...
@@ -1760,7 +1760,7 @@ Anyway yes, we should have a meeting! I'm probably coming in on Thursday if you 
 # Re: Chogue
 
 ```
-Chris T to Jonathan Lessard
+Chris T to Jonathan
 9 Jun
 ```
 Hey Jonathan,
@@ -1778,7 +1778,7 @@ Let me know if you have any specific questions for feedback.
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 11 Jun
 ```
 we have fans ;)
@@ -1787,7 +1787,7 @@ Do you want a Chogue t-shirt?
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 11 Jun
 ```
 Hah!! Awesome.
@@ -1806,7 +1806,7 @@ Anyway, the notation feels good! Am I forgetting anything?
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 11 Jun
 ```
 Replies in text
@@ -1834,7 +1834,7 @@ I've merged everything back in the master branch so you can start working on the
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 11 Jun
 ```
 Niiiiice. Okay. Will work in master again on the messages for both versions!
@@ -1844,7 +1844,7 @@ Niiiiice. Okay. Will work in master again on the messages for both versions!
 # Algebraic Chogue Notation
 
 ```
-me to Jonathan
+Pippin to Jonathan
 11 Jun
 ```
 So I went in and made the changes
@@ -1859,7 +1859,7 @@ The "missing" thing is especially hilarious with a king. Near death experience..
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 11 Jun
 ```
 Cool!
@@ -1869,7 +1869,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 11 Jun
 ```
 Done. At some point should generate the longest possible message and see if it fits, I guess something like
@@ -1887,14 +1887,14 @@ Just realised I can test this by pasting it into the status line's UI bit I gues
 # Some more appreciation
 
 ```
-me to Jonathan
+Pippin to Jonathan
 12 Jun
 ```
 ![](images/pure-genius.png)
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 12 Jun
 ```
 nice!
@@ -1903,7 +1903,7 @@ I'm still working on stabilizing this stupid thing... I think (for the 100th tim
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 12 Jun
 ```
 Haha. Argh. (I noticed what might be a bug of mine where in what I thought was 'chess mode' I still saw a flavour text. Also I think the piece colours snuck back in somehow or I messed up the push or didn't push. Will fix again later, plus we still have the length problem anyway :/)
@@ -1912,7 +1912,7 @@ So is my best use of time to wait until there's a 'stable candidate' and then te
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 12 Jun
 ```
 I suppose you can play with the length problem but also the generation of maps with rooms that don't quite connect. It has happened to me again and to Chris. I think this might happen when the resolution (not in terms of pixels but of tile numbers in x and y) is too small? It didn't happen before I lowered the map size. We could revert, but I like this scale.
@@ -1923,7 +1923,7 @@ You can also wait for a more stable version!
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 12 Jun
 ```
 Ok, merged the stable (?) version to master. Time to stress test!
@@ -1942,7 +1942,7 @@ Jonathan
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 13 Jun
 ```
 Dear god.
@@ -1954,14 +1954,14 @@ Although I'd think in pawn attacks queening square but misses you would want the
 # The attacking sound
 
 ```
-me to Jonathan
+Pippin to Jonathan
 12 Jun
 ```
 Oh my god I just heard it for the first time and died laughing!
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 12 Jun
 ```
 ha ha!
@@ -1971,7 +1971,7 @@ ha ha!
 # chogue redemption
 
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 11 Jun
 ```
 Hi,
@@ -1988,7 +1988,7 @@ Jonathan
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 11 Jun
 ```
 Heh. Wow that sounds pretty spectacular - will have to take a look and see if I understand it!
@@ -1997,7 +1997,7 @@ Will go in now and do some texts.
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 11 Jun
 ```
 yes, so it turn out...
@@ -2014,7 +2014,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 11 Jun
 ```
 Ah, object oriented programming business. I know that sometimes, but never at the right time so have fallen prey to it plenty. But that makes sense that it would be screwing so much up! When did that fix go in? We have to stress test the game of course... saw whacky things today (like my own rook attacking my queen on a diagonal when I tried to move it), but they may have been before that fix.
@@ -2023,7 +2023,7 @@ I guess at some point I should turn my eye toward serious bug finding and report
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 12 Jun
 ```
 yes--do report bugs!
@@ -2033,7 +2033,7 @@ yes--do report bugs!
 # Map generation bug!
 
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 11 Jun
 ```
 First time I see it!
@@ -2042,14 +2042,14 @@ First time I see it!
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 11 Jun
 ```
 Oohhhhhhh shit. Weird. Weird! So it drew that level from that attached image file? Wtf?
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 11 Jun
 ```
 I make it save every generation to a file so I can check it.
@@ -2058,14 +2058,14 @@ I assume the resolution might be a bit low for the algo...
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 11 Jun
 ```
 Weird... the resolution of the map? But isn't it pulling out colours per pixel? I guess we can draw a bigger image in the generator?
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 12 Jun
 ```
 I meant the resolution of the map itself!
@@ -2075,7 +2075,7 @@ I meant the resolution of the map itself!
 # bug
 
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 12 Jun
 ```
 While playing in Classic Chogue and only a king left, I got this message:
@@ -2086,21 +2086,21 @@ Is it maybe attacking the "red" knight?
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 13 Jun
 ```
 Huh! I guess so? Do the black pieces attack red pieces???
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 13 Jun
 ```
 Not supposed to! If I see it again I'll try to track what happens.
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 13 Jun
 ```
 Hehe.
@@ -2112,7 +2112,7 @@ I have a lead on the impossible dungeon bug. It's actually not uncommon in the m
 # Maybe this?
 
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 13 Jun
 ```
 But then I'm wondering... what would be the victory screen? The same thing with "black king" ? Seems a bit underwhelming for such a difficult victory!
@@ -2121,7 +2121,7 @@ But then I'm wondering... what would be the victory screen? The same thing with 
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 13 Jun
 ```
 Totally like that! (Maybe with defeated/captured based on whether it's HP or not.)
@@ -2133,7 +2133,7 @@ The other one, capturing a black king, is probably the main thing we still need 
 # The worst case
 
 ```
-me to Jonathan
+Pippin to Jonathan
 13 Jun
 ```
 The new worst case status line would actually be:
@@ -2144,7 +2144,7 @@ Pawns have shorter names, but on attacking they have their square in the notatio
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 14 Jun
 ```
 ha ha...  so unlikely ;)
@@ -2180,7 +2180,7 @@ I think that’s all the thoughts I have. And again, I had so much fun playing C
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 11 Jun
 ```
 Chris' friend's comments.
@@ -2198,7 +2198,7 @@ jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 11 Jun
 ```
 Interesting about the 'infinite' mode... as you say, it already was, but I guess it's just unimaginable to not capture a king when you see one!
@@ -2219,7 +2219,7 @@ Hmmm.
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 12 Jun
 ```
 Yes--these things need to be settled. I'm not sure we even need the end screens, or perhaps they could reuse the flavor text "The Rook defeated your King".
@@ -2234,7 +2234,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 13 Jun
 ```
 I think some kind of end screen is still cool. Actually we're now kind of free to completely mimic Rogue? It has that tombstone image with an inscription. We could write
@@ -2254,7 +2254,7 @@ But yes let's meet again to nail down the 'last' things. I'm at TAG tomorrow for
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 13 Jun
 ```
 I tried to make the game be aware of checkmate... it works...80% of the time, as Chogue usually does ;) So it's probably easier to keep a Rogue ending. The good news is that it forced me to look again at the AI code and it's much tighter (especially for the King that now wants to avoid being eaten at all cost... I  had a great moment where I was trying to corner him and he fled by the stairs!).
@@ -2270,7 +2270,7 @@ Jonathan
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 13 Jun
 ```
 Friday Choguery sounds like a great idea. I'm in.
@@ -2283,7 +2283,7 @@ I will fix this map problem and then do some stress testing.
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 13 Jun
 ```
 The beauty of code! The king evading is an artefact from my hack to stage level1 and make sure black's first move is always to take the stairs if he can.
@@ -2298,7 +2298,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 13 Jun
 ```
 Ah. That's so nice... I like that he's a bit of a cowardly rascal... it makes sense to maintain the behaviour given the start of the game? As you say, if we move him to not be right by the stairs (although that starts to sound pretty painful?) then you just have to be a bit careful how you confront him? Gives him some personality anyway...
@@ -2311,7 +2311,7 @@ For Friday: how about a 10am start?
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 14 Jun
 ```
 > Ah. That's so nice... I like that he's a bit of a cowardly rascal... it makes sense to maintain the behaviour given the start of the game? As you say, if we move him to not be right by the stairs (although that starts to sound pretty painful?) then you just have to be a bit careful how you confront him? Gives him some personality anyway...
@@ -2331,7 +2331,7 @@ Ok good! Can it be in my office? Benoîte needs my laptop so I could work on my 
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 14 Jun
 ```
 Good, good, good.
@@ -2343,7 +2343,7 @@ Office is fine! I'll try to think about the hallways a bit more. It's not the en
 # Testing
 
 ```
-me to Jonathan
+Pippin to Jonathan
 13 Jun
 ```
 So I did a bunch of testing and found a few bits and pieces. Some of them are kind of weird and I don't know if registering them on the Issue system is the right way? Or is it?
@@ -2362,7 +2362,7 @@ Pippin
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 13 Jun
 ```
 Ok, will look into those!
@@ -2380,7 +2380,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 13 Jun
 ```
 Ah sounds like you have a bead on all of these!
@@ -2389,7 +2389,7 @@ Losing to the AI... maybe that's an exaggeration but I found myself at level 8 o
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 13 Jun
 ```
 ha ha! "rage quit" button...
@@ -2398,14 +2398,14 @@ do we need one or simply refresh your browser ?
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 13 Jun
 ```
 Hmm. Yeah, something to think about. I like the idea of formal resignation since it's so chessy, but a reload could symbolise that.
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 14 Jun
 ```
 OK---I think all of these things are good now except the "resign" button which we need to decide how to present. I get it though, you're really miserable with just a king and a bishop and countless queens ahead.
@@ -2416,7 +2416,7 @@ see you tomorrow morning?
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 14 Jun
 ```
 I'll do some stressing!
@@ -2425,7 +2425,7 @@ I'll do some stressing!
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 14 Jun
 ```
 cool!
@@ -2435,7 +2435,7 @@ cool!
 # Status line
 
 ```
-me to Jonathan
+Pippin to Jonathan
 13 Jun
 ```
 I fixed it in the time honoured fashion... I made the font smaller. It's still perfectly readable in full screen and seeeeeeeems fine in a WebGLish... or maybe not. Sigh.
@@ -2444,7 +2444,7 @@ Well we can take a look at it. The simplest thing is of course to relieve oursel
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 14 Jun
 ```
 Ah, the time honored fashion!
@@ -2459,7 +2459,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 14 Jun
 ```
 Totally agree the size difference is distracting. Don't feel it's a long-term solution.
@@ -2470,7 +2470,7 @@ That said... if the overflow doesn't bother us we can go that route? I feel like
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 14 Jun
 ```
 It works but looks like shit :
@@ -2483,7 +2483,7 @@ bleh... so maybe if the line goes over X characters it replaces one of the phras
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 14 Jun
 ```
 That really does look bad.
@@ -2492,14 +2492,14 @@ Yeah, I think the dynamic version makes sense. Should be okay to write one that 
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 14 Jun
 ```
 hardcooode!
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 14 Jun
 ```
 hahaha
@@ -2509,7 +2509,7 @@ hahaha
 # cowardly king
 
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 14 Jun
 ```
 I've implemented the cowardly kind mechanic
@@ -2523,7 +2523,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 14 Jun
 ```
 Hehe. Saw him scurry away!
@@ -2533,7 +2533,7 @@ Hehe. Saw him scurry away!
 # Fixed the hallways
 
 ```
-me to Jonathan
+Pippin to Jonathan
 14 Jun
 ```
 They no longer touch rooms and create visibility confusion.
@@ -2542,7 +2542,7 @@ There is room for a further slightly more annoying fix to allow rooms on the per
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 14 Jun
 ```
 I really like the new tunnels... very tunnelly!
@@ -2551,7 +2551,7 @@ I think they're perfect
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 14 Jun
 ```
 Done and done!
@@ -2560,7 +2560,7 @@ I see you're pushing stuff right now? Was going to write the hardcoding of notat
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 14 Jun
 ```
 Nah, go ahead!
@@ -2575,7 +2575,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 14 Jun
 ```
 Just fixed the status line thing. It now rechooses its attack verb if the current one is too long. While doing that I added a new symbol for a miss (a period) to distinguish them as they feel semantically pretty different? We could choose something else or revert (though it was handy for my hacky code for generating the appropriate message).
@@ -2584,7 +2584,7 @@ When testing I think I saw a queen capture my queen but the status line report i
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 14 Jun
 ```
 Great!
@@ -2593,7 +2593,7 @@ As for the erroneous report... no idea what that is!
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 14 Jun
 ```
 I added a Victory screen proposition that allows players to either CONTINUE exploring or RESTART
@@ -2602,14 +2602,14 @@ though now that I'm writing this, I suppose we should make sure the black king d
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 14 Jun
 ```
 Is the king still spawning early? Can't find him to test! :)
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 14 Jun
 ```
 Oh... no, removed it.
@@ -2623,7 +2623,7 @@ Jo
 # Last miles
 
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 15 Jun
 ```
 Hey!
@@ -2642,7 +2642,7 @@ Jo
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 16 Jun
 ```
 I think Tuesday looks very achievable yeah!
@@ -2689,7 +2689,7 @@ Anyway we're almost there! Bring on Tuesday!
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 18 Jun
 ```
 Hi!
@@ -2743,7 +2743,7 @@ he he. Yes, good. I liked Cherry Chogue because it is also kind of a more easy f
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 18 Jun
 ```
 Yo.
@@ -2754,42 +2754,42 @@ Everything else: yeah I think we're heading into pretty solid decisions for the 
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 19 Jun
 ```
 10h is good I think. At Concordia or at la Petite Marche?
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 19 Jun
 ```
 Oh right, different computer configuration! Hmm, well I'm certainly open to La Petite Marche if we want to just stay up in our corner of the world?
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 19 Jun
 ```
 All right, see you there!
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 19 Jun
 ```
 Okay! (Very fitting to hopefully 'end' there, since it was also kind of the starting point at least in terms of that original paper prototype etc.)
 
 ---
 ```
-Jonathan Lessard to me
+Jonathan to Pippin
 19 Jun
 ```
 Yes, I was thinking of that. How coherent we are.
 
 ---
 ```
-me to Jonathan
+Pippin to Jonathan
 19 Jun
 ```
 Must be all that MDMA...
