@@ -1,6 +1,8 @@
 # _Chogue_ Press Kit
 
 #### [Play _Chogue_ Online](https://jonathanlessard.net/chogue/) (desktop only)
+#### [Download _Chogue_ for Mac OS X](https://github.com/pippinbarr/chogue/releases/download/v1.0/chogue-mac.zip)
+#### [Download _Chogue_ for Windows](https://github.com/pippinbarr/chogue/releases/download/v1.0/chogue-win.zip)
 
 ## The basics
 
