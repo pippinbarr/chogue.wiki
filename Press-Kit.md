@@ -1,6 +1,6 @@
 # _Chogue_ Press Kit
 
-#### [Play _Chogue_ Online](https://jonathanlessard.net/chogue/)
+#### [Play _Chogue_ Online](https://jonathanlessard.net/chogue/) (desktop only)
 
 ## The basics
 
