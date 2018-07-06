@@ -1,13 +1,11 @@
 # _Chogue_ Press Kit
 
-#### [Play _Chogue_ Online](https://pippinbarr.github.io/chogue/)
-#### [Download _Chogue_ for Mac OS X]()
-#### [Download _Chogue_ for Windows]()
+#### [Play _Chogue_ Online](https://jonathanlessard.net/chogue/)
 
 ## The basics
 
 * Developers: [Jonathan Lessard](http://jonathanlessard.net/) and [Pippin Barr](http://www.pippinbarr.com/)
-* Release: XXX
+* Release: Thursday, 12 July 2018
 * Platforms: Browser, Mac OS X, Windows
 * Project repository: https://www.github.com/pippinbarr/chogue/
 * Price: $0.00
@@ -18,7 +16,7 @@ Jonathan and Pippin are experimental game developers who have made games about e
 
 ## Description
 
-_Look! Up in the sky! It's a Chess Rogue-like! It's a Rogue Chess-like! No! It's Chogue! Faster than a Blitz Chess player who just drank a Potion of Haste! More powerful than than a Sicilian Dragon! Able to leap tall buildings in a single bound! It's the Chogue that refreshes!_
+_Look! Up in the sky! It's a Chess! It's a Rogue! No! It's Chogue! Faster than a Blitz Chess player who just drank a Potion of Haste! More powerful than a Sicilian Dragon! Able to leap tall buildings in a single bound! It's the Chogue that refreshes!_
 
 ---
 
