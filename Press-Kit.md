@@ -68,7 +68,8 @@ _Chogue_ is an open source game licensed under a [Creative Commons Attribution-N
 
 ## Press
 
-- Coming soon?
+- Wilbur, Brock. [In roguelike chess adventure Chogue you hunt the king](https://www.rockpapershotgun.com/2018/07/14/in-roguelike-chess-adventure-chogue-you-hunt-the-king/). Rock, Paper, Shotgun. 14 July 2018.
+- Sykes, Tom. [Free games of the week](https://www.pcgamer.com/free-games-of-the-week/). PC Gamer. 11 August 2018.
 
 ## Additional Links
 
