@@ -51,7 +51,7 @@ _Chogue_ is an open source game licensed under a [Creative Commons Attribution-N
 
 ### Gameplay Video
 
-[![Trailer Thumbnail](https://img.youtube.com/vi/-IxtRJ9NF9bA/0.jpg)](https://www.youtube.com/watch?v=IxtRJ9NF9bA)
+[![Trailer Thumbnail](https://img.youtube.com/vi/IxtRJ9NF9bA/0.jpg)](https://www.youtube.com/watch?v=IxtRJ9NF9bA)
 
 ## Images
 
