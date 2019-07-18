@@ -6,7 +6,7 @@
 ## The basics
 
 * Developers: [Jonathan Lessard](http://jonathanlessard.net/) and [Pippin Barr](http://www.pippinbarr.com/)
-* Release: Thursday, XX XXXX 2019
+* Release: Wednesday, 24 July 2019
 * Platforms: Android, iOS
 * Project repository: https://www.github.com/pippinbarr/chogue/
 * Price: $0.00
