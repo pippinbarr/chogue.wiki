@@ -1,13 +1,13 @@
 # _Chogue_ Press Kit
 
-## Get Chogue on the App Store
-## Get Chogue on the Google Play Store
+## [Get Chogue on the App Store](https://apps.apple.com/app/chogue/id1464358271)
+## [Get Chogue on the Google Play Store](https://play.google.com/store/apps/details?id=com.BarrLessard.Chogue)
 
 ## The basics
 
 * Developers: [Jonathan Lessard](http://jonathanlessard.net/) and [Pippin Barr](http://www.pippinbarr.com/)
 * Release: Wednesday, 24 July 2019
-* Platforms: Android, iOS
+* Platforms: [Android](https://play.google.com/store/apps/details?id=com.BarrLessard.Chogue), [iOS](https://apps.apple.com/app/chogue/id1464358271)
 * Project repository: https://www.github.com/pippinbarr/chogue/
 * Price: $0.00
 
