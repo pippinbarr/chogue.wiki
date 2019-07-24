@@ -67,8 +67,7 @@ _Chogue_ is an open source game licensed under a [Creative Commons Attribution-N
 
 ## Press
 
-- Wilbur, Brock. [In roguelike chess adventure Chogue you hunt the king](https://www.rockpapershotgun.com/2018/07/14/in-roguelike-chess-adventure-chogue-you-hunt-the-king/). Rock, Paper, Shotgun. 14 July 2018.
-- Sykes, Tom. [Free games of the week](https://www.pcgamer.com/free-games-of-the-week/). PC Gamer. 11 August 2018.
+- André Péloquin. [Après Auto Chess, voici CHOGUE, une création québécoise étrangement l'fun!](https://www.pesesurstart.com/2019/07/22/apres-auto-chess-voici-chogue-une-creation-quebecoise-etrangement-lfun). Pèse sur Start. 22 July 2019.
 
 ## Additional Links
 
