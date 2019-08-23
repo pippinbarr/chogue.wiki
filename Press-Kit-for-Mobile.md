@@ -70,6 +70,7 @@ _Chogue_ is an open source game licensed under a [Creative Commons Attribution-N
 - André Péloquin. [Après Auto Chess, voici CHOGUE, une création québécoise étrangement l'fun!](https://www.pesesurstart.com/2019/07/22/apres-auto-chess-voici-chogue-une-creation-quebecoise-etrangement-lfun). Pèse sur Start. 22 July 2019.
 - Joel Couture. [‘Chogue’ Turns Chess Into a Roguelike Dungeon Crawler](https://indiegamesplus.com/2019/08/chogue-turns-chess-into-a-roguelike-dungeon-crawler). Indie Games Plus. 1 August 2019.
 - Olivier Sylvestre. [Les applications de la semaine: un «Rogue» hybride](https://www.ledevoir.com/vivre/559862/applications-de-la-semaine-les-applications-de-la-semaine). Le Devoir. 3 August 2019.
+- Jared Nelson. [Out Now: ‘GRIS’, ‘Farm Punks’, ‘Gears POP!’, ‘Battle Hunters’, ‘Banana Kong Blast’, ‘Hot Wheels Infinite Loop’, ‘Type II’, ‘Tombshaft’, ‘while True: learn()’, ‘Man Vs. Missiles: Combat’ and More](https://toucharcade.com/2019/08/21/best-new-iphone-games-august-22nd/). Touch Arcade. 21 August 2019.
 
 ## Additional Links
 
